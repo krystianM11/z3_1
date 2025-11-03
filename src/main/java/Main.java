@@ -1,4 +1,4 @@
-public class Main {
+public class Kwadrat {
     public static void main(String[] args) {
         int rozmiar = 5; 
         for (int i = 0; i < rozmiar; i++) {       
